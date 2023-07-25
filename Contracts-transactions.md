@@ -1,7 +1,7 @@
 ## LockDealNFT
 * Address: `0x57e0433551460e85dfC5a5DdafF4DB199D0F960A`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x706ecaa3e896ca1515d82324c3160be98dd7f9e27be1c677b8c15c94e4488e68)
-* setApprovedProvider:  [BSC testnet transaction](https://testnet.bscscan.com/tx/0x706ecaa3e896ca1515d82324c3160be98dd7f9e27be1c677b8c15c94e4488e68)
+* setApprovedProvider:  [BSC testnet transaction](https://testnet.bscscan.com/tx/0x86a86c9eacde15d53bdbb76db0ffc8e9be5cd1c5525b33055192487917073a07)
 * setBaseURI: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xba9c0e746ad9180da1b25a02fecbc6c7c8d5790e808c339990fcbf31c1395d63)
 
 ## DealProvider
