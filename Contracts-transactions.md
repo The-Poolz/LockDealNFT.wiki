@@ -9,7 +9,7 @@
 * Contract **creation**:  [BSC testnet transaction](https://testnet.bscscan.com/tx/0xf51048c9183d38c1e7fed6da02ac821b7489a951bbb8a9b9b0b1d40a52add04e)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x69b6460941e663199478f89b478d325a35f556c55dc2513b4da19fd9c74f4c9f)
 * **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xdef8992e635ea35e9e56ad74731e4e6652c27ed7a014d1f825de037f1d5f98a1)
-* **Withdraw** (`safeTransferFrom`) pool:
+* **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xc7e926d79b9ced7ae7833531463727527e4ca93add0d1d9dee9fccaa5cace5b3)
 
 ## LockProvider
 * Address: `0xD5dF3f41Cc1Df2cc42F3b683dD71eCc38913e0d6`
