@@ -31,7 +31,7 @@
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xb186544138dc161a7cf7b23d97874d32ba3e1a1105bd0e2495bde3ec5f8211da)
 * **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x9aad2cf1c5698f9afa218c5b660f9b8504dea58846766dcacb854c7621a190c9)
 * **Withdraw** (`safeTransferFrom`) pool:
-* Refund (`safeTransferFrom` to `RefundProvider`)
+* **Refund** (`safeTransferFrom` to `RefundProvider`)
 
 ## Collateral
 * Address: `0xDB65cE03690e7044Ac12F5e2Ab640E7A355E9407`
