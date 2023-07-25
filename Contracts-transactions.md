@@ -9,37 +9,37 @@
 * Contract **creation**:  [BSC testnet transaction](https://testnet.bscscan.com/tx/0xf51048c9183d38c1e7fed6da02ac821b7489a951bbb8a9b9b0b1d40a52add04e)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x69b6460941e663199478f89b478d325a35f556c55dc2513b4da19fd9c74f4c9f)
 * **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xdef8992e635ea35e9e56ad74731e4e6652c27ed7a014d1f825de037f1d5f98a1)
-* **Withdraw** pool:
+* **Withdraw** (`safeTransferFrom`) pool:
 
 ## LockProvider
 * Address: `0xD5dF3f41Cc1Df2cc42F3b683dD71eCc38913e0d6`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x9e93ce563d30ef6fd0c28f018febc9379330b70e10379fdea5b46d5a3735311e)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x46aef7e70da02bdebf616cb3f8dd968630a41a55ea4b95608379e8d7464952cd)
 * **Split** pool:
-* **Withdraw** pool:
+* **Withdraw** (`safeTransferFrom`) pool:
 
 ## TimedProvider
 * Address: `0x5C0cB6dd68102f51DC112c3ceC1c7090D27853bc`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xaa55c8424228f1fe48f3274c54c385d698995bbdeac77a6abe6aa23570ad5774)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xa6571d9d4635e2fc4732fefa8b3ed9210085da1bf72328b9535d6705b9b113ea)
 * **Split** pool:
-* **Withdraw** pool:
+* **Withdraw** (`safeTransferFrom`) pool:
 
 ## RefundProvider
 * Address: `0x5eBa5A16A42241D4E1d427C9EC1E4C0AeC67e2A2`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x378fc4113bee451df18ef5c6c9502fcfc1d35cd313dd44ec96686d5256190976)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xb186544138dc161a7cf7b23d97874d32ba3e1a1105bd0e2495bde3ec5f8211da)
 * **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x9aad2cf1c5698f9afa218c5b660f9b8504dea58846766dcacb854c7621a190c9)
-* **Withdraw** pool:
+* **Withdraw** (`safeTransferFrom`) pool:
 
 ## Collateral
 * Address: `0xDB65cE03690e7044Ac12F5e2Ab640E7A355E9407`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xd6bfd574fb2dc1b590c0cd9e9500011eaaea79c246d7e789d4f26bda4503f763)
-* **Withdraw**:
+* **Withdraw** (`safeTransferFrom`):
 
 ## BundleProvider
 * Address: `0xF1Ce27BD46F1f94Ce8Dc4DE4C52d3D845EfC29F0`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x4e6a74a124722d1fecd8e0ece9ce75de096c90a97f57f72f10de547568127aff)
 * Create **new pool**:
 * **Split** pool:
-* **Withdraw** pool:
+* **Withdraw** (`safeTransferFrom`) pool:
