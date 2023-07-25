@@ -15,7 +15,7 @@
 * Address: `0xD5dF3f41Cc1Df2cc42F3b683dD71eCc38913e0d6`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x9e93ce563d30ef6fd0c28f018febc9379330b70e10379fdea5b46d5a3735311e)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x46aef7e70da02bdebf616cb3f8dd968630a41a55ea4b95608379e8d7464952cd)
-* **Split** pool:
+* **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xfaee73f78186a2c49917e2e0d9b067ccb72b95d105127a520516a304e7435eca)
 * **Withdraw** (`safeTransferFrom`) pool:
 
 ## TimedProvider
