@@ -30,9 +30,9 @@ This section presents each provider and describes the metadata attributes associ
 - MainCoin
 
 ### CollateralProvider:
-- Left Amount for next Pool (poolId + 1)
-- Left Amount for Pool after next (poolId + 2)
-- Left Amount for Pool three steps ahead (poolId + 3)
+- Left Amount for Main Coin Collector (poolId + 1)
+- Left Amount for Token Holder (poolId + 2)
+- Left Amount for Main Coin Holder (poolId + 3)
 - finishTime
 
 ### BundleProvider:
