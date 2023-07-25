@@ -28,7 +28,7 @@
 ## RefundProvider
 * Address: `0x5eBa5A16A42241D4E1d427C9EC1E4C0AeC67e2A2`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x378fc4113bee451df18ef5c6c9502fcfc1d35cd313dd44ec96686d5256190976)
-* Create **new pool**:
+* Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xfbd5cd539bb2152ff71bbcfaa8ab5e4de2e987107433da9fd4fbea3b2bf004a5)
 * **Split** pool:
 * **Withdraw** pool:
 
