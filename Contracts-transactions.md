@@ -22,7 +22,7 @@
 * Address: `0x5C0cB6dd68102f51DC112c3ceC1c7090D27853bc`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xaa55c8424228f1fe48f3274c54c385d698995bbdeac77a6abe6aa23570ad5774)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xa6571d9d4635e2fc4732fefa8b3ed9210085da1bf72328b9535d6705b9b113ea)
-* **Split** pool:
+* **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xa2460ea4d5e3237398a1f4329ab0d71a343a6a68d3a9cb72bd10487f61ca05c8)
 * **Withdraw** (`safeTransferFrom`) pool:
 
 ## RefundProvider
