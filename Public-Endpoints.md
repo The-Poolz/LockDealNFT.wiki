@@ -1,8 +1,5 @@
 The following is an overview of public endpoints associated with different providers, elucidating how tokens can be minted, deposited, withdrawn, or refunded in this system.
 
----
-# Public Endpoints for Providers
-
 ## LockDealNFT:
 - **Base NFT (IERC721)**: Interface for the NFT.
 - **Data View Function**: Retrieves data.
