@@ -25,7 +25,7 @@ This section presents each provider and describes the metadata attributes associ
 ### RefundProvider:
 - RateToWei
 - CollateralId
-- Provider for next Pool (poolId +1)
+- Attributes for CollateralId Pool
 - Attributes for next Pool (poolId +1)
 - MainCoin
 
