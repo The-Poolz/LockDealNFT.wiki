@@ -41,6 +41,6 @@
 ## BundleProvider
 * Address: `0xF1Ce27BD46F1f94Ce8Dc4DE4C52d3D845EfC29F0`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x4e6a74a124722d1fecd8e0ece9ce75de096c90a97f57f72f10de547568127aff)
-* Create **new pool**:
+* Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x28376e4cdbf13521956c7bd21904601fd2debbd89f87c96b90f7f34fb0096174)
 * **Split** pool:
 * **Withdraw** (`safeTransferFrom`) pool:
