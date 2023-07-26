@@ -36,7 +36,7 @@
 ## Collateral
 * Address: `0xDB65cE03690e7044Ac12F5e2Ab640E7A355E9407`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xd6bfd574fb2dc1b590c0cd9e9500011eaaea79c246d7e789d4f26bda4503f763)
-* **Withdraw** (`safeTransferFrom`):
+* **Withdraw** (`safeTransferFrom`): [BSC testnet transaction](https://testnet.bscscan.com/tx/0x1ee418f10ca59ad7652f54fcea8044f3bf34ba47264b2bb493a78adc01a060ba)
 
 ## BundleProvider
 * Address: `0xF1Ce27BD46F1f94Ce8Dc4DE4C52d3D845EfC29F0`
