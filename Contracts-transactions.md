@@ -43,4 +43,4 @@
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x4e6a74a124722d1fecd8e0ece9ce75de096c90a97f57f72f10de547568127aff)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x28376e4cdbf13521956c7bd21904601fd2debbd89f87c96b90f7f34fb0096174)
 * **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x5688480dc717aac821ce367791cd2e8b2859a0019f26cfe82da6b64d7112be30)
-* **Withdraw** (`safeTransferFrom`) pool:
+* **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xb5e8c303db1b50ea2eeadaf24c7f80edaed8de6dbc7297b2352041ab3d2eead0)
