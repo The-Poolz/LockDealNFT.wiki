@@ -2,10 +2,12 @@ This section presents each provider and describes the metadata attributes associ
 
 we can use this information in this format: https://docs.opensea.io/docs/metadata-standards
 
+add display_type for each name
+
 ## LockDealNFT: 
-- Token
-- Provider
-- {Back-end}.last-block
+- Pool id (number)
+- Token (string)
+- Provider name (string) 
 
 ## Simple Providers:
 
@@ -14,18 +16,17 @@ we can use this information in this format: https://docs.opensea.io/docs/metadat
 
 ### LockProvider:
 - DealProvider.leftAmount
-- startTime
+- startTime (date)
 
 ### TimedProvider:
-- DealProvider.leftAmount
-- LockProvider.startTime
-- finishTime
-- startAmount
+- DealProvider.leftAmount (max value = startAmount)
+- LockProvider.startTime (date)
+- finishTime (date)
 
 ## Advanced Providers:
 
 ### RefundProvider:
-- RateToWei
+- RateToWei (number)
 - CollateralId
 - Attributes for CollateralId Pool
 - Attributes for next Pool (poolId +1)
