@@ -1,5 +1,7 @@
 This section presents each provider and describes the metadata attributes associated with each one.
 
+we can use this information in this format: https://docs.opensea.io/docs/metadata-standards
+
 ## LockDealNFT: 
 - Token
 - Provider
