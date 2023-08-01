@@ -25,6 +25,11 @@ add display_type for each name
 
 ## Advanced Providers:
 
+### BundleProvider:
+- LastSubPoolId
+- Attributes for next Pool (poolId + 1)
+- Attributes for each subsequent pool up to the LastSubPoolId
+
 ### RefundProvider:
 - RateToWei (number)
 - CollateralId
@@ -37,8 +42,3 @@ add display_type for each name
 - Left Amount for Token Holder (poolId + 2)
 - Left Amount for Main Coin Holder (poolId + 3)
 - finishTime
-
-### BundleProvider:
-- LastSubPoolId
-- Attributes for next Pool (poolId + 1)
-- Attributes for each subsequent pool up to the LastSubPoolId
