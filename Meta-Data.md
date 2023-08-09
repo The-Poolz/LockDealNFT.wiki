@@ -39,6 +39,6 @@ add display_type for each name
 
 ### CollateralProvider:
 - Left Amount for Main Coin Collector (poolId + 1)
-- Left Amount for Token Holder (poolId + 2)
+- Left Amount for Token Collector (poolId + 2)
 - Left Amount for Main Coin Holder (poolId + 3)
 - finishTime
