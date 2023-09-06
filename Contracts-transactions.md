@@ -1,3 +1,7 @@
+## VaultManager
+* Address: `0x73979446476846718Aa80A4CD7d1219df7cF8C87`
+* Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x0ece17c5c8b809ff907b20edfd1175ffbce32a1904850cead0b0b1c7d3f3318a)
+
 ## LockDealNFT
 * Address: `0x57e0433551460e85dfC5a5DdafF4DB199D0F960A`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x706ecaa3e896ca1515d82324c3160be98dd7f9e27be1c677b8c15c94e4488e68)
