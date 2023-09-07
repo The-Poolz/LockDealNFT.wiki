@@ -36,19 +36,19 @@
 * Address: `0x7254A337D05d3965D7D3d8c1a94Cd1CFCD1b00d6`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xfb263c77434858aaf0ee76a62a504a24ec4a199c9dccb3fc13cde55a40e9217a)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x241aea800a990ad20e545a9443e5627854450ba35172be5edbc9a429b4c3ce87)
-* **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x55b96b5e775a3e5c210742771d1f060f9585404321f06ea68c886aafc3484a26)
+* **Split** pool with ratio: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x55b96b5e775a3e5c210742771d1f060f9585404321f06ea68c886aafc3484a26)
 * (old)**Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xb8a8f1c9ea92c6b6c18170ec539c990d2e2af02e9709e80a1382f46157ad4839)
 * **Refund** (`safeTransferFrom` to `RefundProvider`): [BSC testnet transaction](https://testnet.bscscan.com/tx/0x8ea41426450e546b332bb8db031efe6762e6bb0ee07f25c45fb2139e04518c13)
 
 ## Collateral
 * Address: `0x8Bf8Cf18c5cB5De075978394624674bA19b96d1B`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xc9cb981120a580ec1b824b40516ef13b0a89918465fb5f280282022d5052b41a)
-* **Split** pool:
+* **Split** pool with ratio(safeTransferFrom): [BSC testnet transaction](https://testnet.bscscan.com/tx/0x58c3c9825299b0dc3960c9b8aa6eafc27e061194393ad644251ae5494f6b3c09)
 * **Withdraw** (`safeTransferFrom`): [BSC testnet transaction](https://testnet.bscscan.com/tx/0xf12228db394817e1ab77b84f1d692dac8af8d78e1273f241dcd3e38e7145d845)
 
 ## BundleProvider
 * Address: `0x70dECfD5e51C59EBdC8AcA96bf22da6aFF00b176`
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x49c18bbc3f132a782436cbf0e25117773cae6ae7c66860462d81ad9c3415e812)
 * Create **new pool**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xd139f283b747511a692231aeab61203d484c2a7016b85e500849947cef14f048)
-* **Split** pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x93c2b356d2e889b78738cc789725edf1a67a4d06d798f9e05d5198e96a36d1fb)
+* **Split** pool with ratio: [BSC testnet transaction](https://testnet.bscscan.com/tx/0x93c2b356d2e889b78738cc789725edf1a67a4d06d798f9e05d5198e96a36d1fb)
 * **Withdraw** (`safeTransferFrom`) pool: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xa2a099e10afe6eb87f68610b2734da6d6908450d2a4cfb34662847817cab26ef)
