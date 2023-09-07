@@ -9,6 +9,7 @@
 * Contract **creation**: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xb93288290d5f55a58848b0e23c91e12455c7e4462624be19c2ca2b8745e7db15)
 * setApprovedProvider:  [BSC testnet transaction](https://testnet.bscscan.com/tx/0x6867c138571bf3de63e1b98fa8640e77ed0bebcc56d129e1f0e1c2c54f9c0f90)
 * setBaseURI: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xa24e0d2bc623cdcf5a2fe017b51c01d574bc096f35014ae83c588f231252cc27)
+* approvePoolTransfers: [BSC testnet transaction](https://testnet.bscscan.com/tx/0xe3e69ac07ba668d8f4fd627a9c7d5a63804716118d7e5f02380e0b042d3bb78c)
 
 ## DealProvider
 * Address: `0x6B31bE09cF4e2da92F130B1056717fEa06176CeD`
