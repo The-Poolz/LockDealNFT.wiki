@@ -10,7 +10,11 @@
 
 `The User` create new **DealProvider NFT**: https://testnet.bscscan.com/tx/0x63fdb070210fb84afc7b1d3bad1f91e68664bf27c5fb5e28a2e94438774fe3d6
 
+`The User` withdraw **DealProvider NFT**: https://testnet.bscscan.com/tx/0xbb7391e2e8178f6395d99a1df2b0b6e0659d9b55271223c2dc1cdc0ccbad3665
+
 `The User` create new **LockProvider NFT**: https://testnet.bscscan.com/tx/0x3c722795f43526e1603ee819c366f023b7c8010bc1f8c9788186d2b5a68d25e5
+
+`The User` withdraw **DealProvider NFT**: https://testnet.bscscan.com/tx/0xbb7391e2e8178f6395d99a1df2b0b6e0659d9b55271223c2dc1cdc0ccbad3665
 
 `The User` create new **TimedProvider NFT**: https://testnet.bscscan.com/tx/0x1b6b4c271d7b7a013e064cd1178271f8113b0027412740b99d48aa7ffbb6d00e
 
