@@ -2,7 +2,7 @@
 
 `The User` withdraw **Delay Vault Provider NFT** and received **Simple Provider NFT**(`UpdateParams` + `VaultValueChanged`): https://bscscan.com/tx/0xbe4275333d0328cb9edfaa09723050dd1995ba9ee3a06fe4d551b48f7ccb500d
 
-`The User` withdrow tokens from the old **DelayVault** and received an **NFT Simple Provider** (`UpdateParams`): https://bscscan.com/tx/0x5092e4427d8921414887de920d06c21d0fca9a9eeb4b784852f027f7aaff7b82
+`The User` withdraw tokens from the old **DelayVault** and received an **NFT Simple Provider** (`UpdateParams`): https://bscscan.com/tx/0x5092e4427d8921414887de920d06c21d0fca9a9eeb4b784852f027f7aaff7b82
 
 `The Project Owner` creates mass `Refund Provider NFT Tokens`:  https://testnet.bscscan.com/tx/0xecd98b644906a3ed93dde2c43c8996cfd1d62b073f0fd1d2d8c86cec3de34207
 
