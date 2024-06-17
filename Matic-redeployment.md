@@ -8,27 +8,31 @@ Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironb
 ```
 0xb6B0d332F3B4de249a0108bb58F0A60bb059d0Ee
 ```
-`SetApprovedContract` to **false**: https://polygonscan.com/tx/0xd6908a5f4a559aa175cb90460362d6577cf81b54352f13c5147809a0b4c34286
+* Strapi: `RefundProvider@0.9.1-ironblocks`<br>
+* `SetApprovedContract` to **false**: https://polygonscan.com/tx/0xd6908a5f4a559aa175cb90460362d6577cf81b54352f13c5147809a0b4c34286
 
 **SimpleRefundBuilder:**
 ```
 0xaAA06C1b7D9Bd4577925a7535165e2F76E0f6969
 ```
-`SetApprovedContract` to **false**: https://polygonscan.com/tx/0x1dc534def625e8cdc3ba2d2760badd7c4a882cfe6057e85b412021e0b7036277
+* Strapi: `SimpleRefundBuilder@0.9.1-ironblocks`<br>
+* `SetApprovedContract` to **false**: https://polygonscan.com/tx/0x1dc534def625e8cdc3ba2d2760badd7c4a882cfe6057e85b412021e0b7036277
 
 
 **CollateralProvider:**
 ```
  0xd9f092eD4536E658A039019A7022C2Cff8BCB549
 ```
-`SetApprovedContract` to **false**: https://polygonscan.com/tx/0x6e53532e07b8efee4da90c499e51df4412be9ab1786180b4a550304b34191dea
+* Strapi: `CollateralProvider@0.9.1-ironblocks`<br>
+* `SetApprovedContract` to **false**: https://polygonscan.com/tx/0x6e53532e07b8efee4da90c499e51df4412be9ab1786180b4a550304b34191dea
 
 
 **SimpleBuilder:**
 ```
 0x19DC2A2F214cC7538AF8f138637b21D150eE1030
 ```
-`SetApprovedContract` to **false**: https://polygonscan.com/tx/0x6b196287dcbbc8cb2ba9170e3e91b7f78d3e36805c2387b80362b5df7a9d45de
+* Strapi: `SimpleBuilder@0.9.1-ironblocks`<br>
+* `SetApprovedContract` to **false**: https://polygonscan.com/tx/0x6b196287dcbbc8cb2ba9170e3e91b7f78d3e36805c2387b80362b5df7a9d45de
 
 ### 2. Update contracts versions
 **RefundProvider:**
