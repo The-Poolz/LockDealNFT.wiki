@@ -62,3 +62,6 @@ Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironb
 ```
 * **Strapi:** `SimpleBuilder@1.2.2`<br>
 * **SetApprovedContract** to `true`: https://polygonscan.com/tx/0x73d49e27887c81afe21d979e96389df6aedc1eb9ac77d59fce932004596aa9b4
+### 3. Locking NFTs
+* Create mass **LockProvider NFTs** by using **SimpleBuilder**: https://polygonscan.com/tx/0xc3fd1d439a02c73460ea11a209a1cf7def7d2a2b418e427078fb6e0f4782e43a
+* Create mass **TimedProvider NFTs** by using **SimpleBuilder**: https://polygonscan.com/tx/0x326109a6005d3fbdc503ec33d3f76a32ab0fee871e6e4b9c30b7b06668633c1c
