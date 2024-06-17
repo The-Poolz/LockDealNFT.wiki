@@ -15,3 +15,20 @@
 ```
 0x19DC2A2F214cC7538AF8f138637b21D150eE1030
 ```
+### New versions of contracts
+**RefundProvider**
+```
+0x34fbf73bfe879b868ae2c0f205762798e29b7037
+```
+**SimpleRefundBuilder**
+```
+0xa20262e67e46b40bdf6e647b3eac3acb504ad04d
+```
+**CollateralProvider**
+```
+ 0x969d6a2a995e0a6e2f82803840581e21ee6f3a97
+```
+**SimpleBuilder**
+```
+0x8d82b419a15deb20c43934f5a40ecf876df37e93
+```
