@@ -1,5 +1,5 @@
 `6/17/2024`
-### Disable contracts:
+### 1. Disable contracts:
 Due to the vulnerabilities, the `RefundProvider`, `CollateralProvider`, `SimpleBuilder`, and `SimpleRefundBuilder` contracts have been updated to newer versions.
 
 Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironblocks...v0.9.6
@@ -30,7 +30,7 @@ Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironb
 ```
 `SetApprovedContract` to **false**: https://polygonscan.com/tx/0x6b196287dcbbc8cb2ba9170e3e91b7f78d3e36805c2387b80362b5df7a9d45de
 
-### New versions of contracts
+### 2. Update contracts versions
 **RefundProvider**
 ```
 0x34fbf73bfe879b868ae2c0f205762798e29b7037
