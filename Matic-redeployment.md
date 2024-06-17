@@ -1,5 +1,5 @@
 `6/17/2024`
-### 1. Disable contracts:
+## 1. Disable contracts:
 Due to the vulnerabilities, the `RefundProvider`, `CollateralProvider`, `SimpleBuilder`, and `SimpleRefundBuilder` contracts have been updated to newer versions on the **MATIC** network.
 
 Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironblocks...v0.9.6
@@ -34,7 +34,7 @@ Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironb
 * **Strapi:** `SimpleBuilder@0.9.1-ironblocks`<br>
 * **SetApprovedContract** to `false`: https://polygonscan.com/tx/0x6b196287dcbbc8cb2ba9170e3e91b7f78d3e36805c2387b80362b5df7a9d45de
 
-### 2. Update contracts versions
+## 2. Update contracts versions
 **RefundProvider:**
 ```
 0x34fbf73bfe879b868ae2c0f205762798e29b7037
@@ -62,10 +62,10 @@ Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironb
 ```
 * **Strapi:** `SimpleBuilder@1.2.2`<br>
 * **SetApprovedContract** to `true`: https://polygonscan.com/tx/0x73d49e27887c81afe21d979e96389df6aedc1eb9ac77d59fce932004596aa9b4
-### 3. Application update
+## 3. Application update
 * Update config: https://github.com/The-Poolz/PoolzReactHelper/pull/98
 * Update office: https://github.com/The-Poolz/office-v2/pull/191
 
-### 4. Locking NFTs
+## 4. Locking NFTs
 * Create mass **LockProvider NFTs** by using **SimpleBuilder**: https://polygonscan.com/tx/0xc3fd1d439a02c73460ea11a209a1cf7def7d2a2b418e427078fb6e0f4782e43a
 * Create mass **TimedProvider NFTs** by using **SimpleBuilder**: https://polygonscan.com/tx/0x326109a6005d3fbdc503ec33d3f76a32ab0fee871e6e4b9c30b7b06668633c1c
