@@ -2,6 +2,8 @@
 ### Disable contracts:
 Due to the vulnerabilities, the `RefundProvider`, `CollateralProvider`, `SimpleBuilder`, and `SimpleRefundBuilder` contracts have been updated to newer versions.
 
+Comparing changes: https://github.com/The-Poolz/LockDealNFT/compare/v0.9.1-ironblocks...v0.9.6
+
 **RefundProvider**
 ```
 0xb6B0d332F3B4de249a0108bb58F0A60bb059d0Ee
