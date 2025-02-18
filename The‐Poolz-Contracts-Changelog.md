@@ -5,7 +5,7 @@ In this version, **AdvancedProviders (RefundProvider, CollateralProvider, and Bu
 
 > **Updated **Ironblocks** to version `1.0.13`.**
 
-After the Ironblocks update, a Stack Too Deep error occurred in the contracts. This issue was fixed in the split function by removing the firewallProtectedSig modifier. Additionally, previous versions of Ironblocks had a compiler version limitation that prevented upgrades beyond ^0.8.19. This limitation has now been removed.
+After the **Ironblocks** update, a **Stack Too Deep** error occurred in the contracts. This issue was fixed in the `split` function by removing the `firewallProtectedSig` modifier. Additionally, previous versions of **Ironblocks** had a compiler version limitation that prevented upgrades beyond `^0.8.19`. This limitation has now been removed.
 
 * **Commit:** [`13f36ce`](https://github.com/The-Poolz/LockDealNFT/commit/13f36ce571dae97bbaddbafea986f6c4c488dc60)
 * **Deployment version:** `1.2`
