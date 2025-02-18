@@ -1,3 +1,3 @@
 Welcome to the LockDealNFT wiki!
 
--   [Changelog](#the‐poolz-contracts-changelog)
+-   [Changelog](https://github.com/The-Poolz/LockDealNFT/wiki/The%E2%80%90Poolz-Contracts-Changelog)
