@@ -33,7 +33,10 @@ Deal Provider [10689](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53
 Lock Deal Provider [10690](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10690)
 
 Timed Deal Provider [10691](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10691)
+
 Split: https://testnet.bscscan.com/tx/0x98ccb2da435dd91ec45b7d540c409b2ec5fd88fc5a48a4cc002c6a74051fe503
+
+Withdraw: https://testnet.bscscan.com/tx/0xbd6d75f5591f7ce9d0dec045707c4d46eb1d2a7323e9c4b98ec751c775945b2d
 
 ### Immutable NFT poolIds
 
@@ -43,3 +46,4 @@ Lock Deal Provider [10693](https://testnet.bscscan.com/token/0xe42876a77108e8b3b
 
 Timed Deal Provider [10694](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10694)
 Split: https://testnet.bscscan.com/tx/0x7b993053c82ef27596492353dfdc1033499b1a1776a5b928c22befff2a7daa30
+Withdraw: https://testnet.bscscan.com/tx/0xdbc2e438583ea94f5b5921bcdae28362b3d933a35b2e69c27556f7019e21d87c
