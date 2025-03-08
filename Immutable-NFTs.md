@@ -48,6 +48,8 @@ Deal Provider [10692](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53
 
 Lock Deal Provider [10693](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10693)
 
+Split: https://testnet.bscscan.com/tx/0x43406983daaf1d49c7ffb8d1cc1cfed266013838c62f6d8cfd7db3b97fdda182
+
 Timed Deal Provider [10694](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10694)
 
 Split: https://testnet.bscscan.com/tx/0x7b993053c82ef27596492353dfdc1033499b1a1776a5b928c22befff2a7daa30
