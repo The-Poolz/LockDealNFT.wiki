@@ -34,8 +34,6 @@ Lock Deal Provider [10690](https://testnet.bscscan.com/token/0xe42876a77108e8b3b
 
 Timed Deal Provider [10691](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10691)
 
-Split: https://testnet.bscscan.com/tx/0x98ccb2da435dd91ec45b7d540c409b2ec5fd88fc5a48a4cc002c6a74051fe503
-
 Withdraw: https://testnet.bscscan.com/tx/0xbd6d75f5591f7ce9d0dec045707c4d46eb1d2a7323e9c4b98ec751c775945b2d
 
 ### Immutable NFT poolIds
@@ -46,18 +44,22 @@ Lock Deal Provider [10693](https://testnet.bscscan.com/token/0xe42876a77108e8b3b
 
 Timed Deal Provider [10694](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10694)
 
-Split: https://testnet.bscscan.com/tx/0x7b993053c82ef27596492353dfdc1033499b1a1776a5b928c22befff2a7daa30
-
 Withdraw: https://testnet.bscscan.com/tx/0xdbc2e438583ea94f5b5921bcdae28362b3d933a35b2e69c27556f7019e21d87c
 
 ### Deal Provider split
 | Description   |     gas usage |% Difference| ~USD Price | Transaction |
 |----------|:-------------:|------:|------:|---:|
 | **Original Split** |  `334,941` |-|1.00$|[link](https://testnet.bscscan.com/tx/0x256498ef826b7201ee7b2fbb1f48512b551e4d340d2f0adf0738b68a983c5cb6) |
-| **Immutable Split** |  `509,774` |+52.2%|$1.53|[link](https://testnet.bscscan.com/tx/0x1cf1106ec569f08455d9b402ffef12ccf1278a51a3abaa8e05142044b5bde16e) | 
+| **Immutable Split** |  `509,774` |+52.2%|1.53$|[link](https://testnet.bscscan.com/tx/0x1cf1106ec569f08455d9b402ffef12ccf1278a51a3abaa8e05142044b5bde16e) | 
 
 ### Lock Deal Provider split
 | Description   |     gas usage |% Difference| ~USD Price | Transaction |
 |----------|:-------------:|------:|------:|---:|
 | **Original Split** |  `376,361` |-|1.13$|[link](https://testnet.bscscan.com/tx/0x9868b72c8f6e40ca6e95a945ba624830645a9d4fc9331118583f5492f1a974f9) |
-| **Immutable Split** |  `575,834` |+53.0%|$1.73|[link](https://testnet.bscscan.com/tx/0x43406983daaf1d49c7ffb8d1cc1cfed266013838c62f6d8cfd7db3b97fdda182) | 
+| **Immutable Split** |  `575,834` |+53.0%|1.73$|[link](https://testnet.bscscan.com/tx/0x43406983daaf1d49c7ffb8d1cc1cfed266013838c62f6d8cfd7db3b97fdda182) | 
+
+### Timed Deal Provider split
+| Description   |     gas usage |% Difference| ~USD Price | Transaction |
+|----------|:-------------:|------:|------:|---:|
+| **Original Split** |  `449,789` |-|1.35$|[link](https://testnet.bscscan.com/tx/0x98ccb2da435dd91ec45b7d540c409b2ec5fd88fc5a48a4cc002c6a74051fe503) |
+| **Immutable Split** |  `715,566` |+59.1%|2.15$|[link](https://testnet.bscscan.com/tx/0x7b993053c82ef27596492353dfdc1033499b1a1776a5b928c22befff2a7daa30) | 
