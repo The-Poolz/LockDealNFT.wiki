@@ -25,3 +25,19 @@ Testnet scanner [link](https://testnet.bscscan.com/address/0x9c3334f3556ff36ed26
 
 Testnet scanner [link](https://testnet.bscscan.com/address/0x2690a247ba4da35a77e05183a7e99677cfa1adf8)
 
+
+### Original NFT poolIds
+
+Deal Provider [10689](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10689)
+
+Lock Deal Provider [10690](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10690)
+
+Timed Deal Provider [10691](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10691)
+
+### Immutable NFT poolIds
+
+Deal Provider [10692](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10692)
+
+Lock Deal Provider [10693](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10693)
+
+Timed Deal Provider [10694](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10694)
