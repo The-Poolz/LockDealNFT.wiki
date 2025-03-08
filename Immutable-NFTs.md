@@ -46,6 +46,8 @@ Withdraw: https://testnet.bscscan.com/tx/0xbd6d75f5591f7ce9d0dec045707c4d46eb1d2
 
 Deal Provider [10692](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10692)
 
+Split: https://testnet.bscscan.com/tx/0x1cf1106ec569f08455d9b402ffef12ccf1278a51a3abaa8e05142044b5bde16e
+
 Lock Deal Provider [10693](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10693)
 
 Split: https://testnet.bscscan.com/tx/0x43406983daaf1d49c7ffb8d1cc1cfed266013838c62f6d8cfd7db3b97fdda182
