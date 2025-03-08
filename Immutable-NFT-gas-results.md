@@ -1,0 +1,25 @@
+# Immutable NFT Gas Results
+
+In the tests, the gas price was set to **3 gwei**, and the **BNB** price was set to **$600**.
+
+**BSC testnet DealProvider address:**
+```solidity
+0x242efDd8Cf3835F86a1483F575a31D29FDE6e5D2
+```
+
+Testnet scanner [link](https://testnet.bscscan.com/address/0x242efdd8cf3835f86a1483f575a31d29fde6e5d2)
+
+**BSC testnet LockDealProvider address:**
+```solidity
+0x9C3334f3556FF36eD267DE3735926db3108f9d2b
+```
+
+Testnet scanner [link](https://testnet.bscscan.com/address/0x9c3334f3556ff36ed267de3735926db3108f9d2b)
+
+**BSC testnet TimedDealProvider address:**
+```solidity
+0x2690A247BA4DA35A77e05183A7E99677cfA1Adf8
+```
+
+Testnet scanner [link](https://testnet.bscscan.com/address/0x2690a247ba4da35a77e05183a7e99677cfa1adf8)
+
