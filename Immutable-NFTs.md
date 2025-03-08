@@ -33,6 +33,7 @@ Deal Provider [10689](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53
 Lock Deal Provider [10690](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10690)
 
 Timed Deal Provider [10691](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10691)
+Split: https://testnet.bscscan.com/tx/0x98ccb2da435dd91ec45b7d540c409b2ec5fd88fc5a48a4cc002c6a74051fe503
 
 ### Immutable NFT poolIds
 
