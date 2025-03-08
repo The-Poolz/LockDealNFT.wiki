@@ -2,6 +2,8 @@
 
 In the tests, the gas price was set to **3 gwei**, and the **BNB** price was set to **$600**.
 
+**Immutable implementation** [link](https://github.com/The-Poolz/LockDealNFT/pull/428)
+
 **BSC testnet DealProvider address:**
 ```solidity
 0x242efDd8Cf3835F86a1483F575a31D29FDE6e5D2
