@@ -30,6 +30,8 @@ Testnet scanner [link](https://testnet.bscscan.com/address/0x2690a247ba4da35a77e
 
 Deal Provider [10689](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10689)
 
+Split https://testnet.bscscan.com/tx/0x256498ef826b7201ee7b2fbb1f48512b551e4d340d2f0adf0738b68a983c5cb6
+
 Lock Deal Provider [10690](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10690)
 
 Split: https://testnet.bscscan.com/tx/0x9868b72c8f6e40ca6e95a945ba624830645a9d4fc9331118583f5492f1a974f9
