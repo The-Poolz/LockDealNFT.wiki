@@ -19,7 +19,7 @@ In the tests, the gas price was set to **5 gwei**, and the **BNB** price was set
 
 **`Testnet scanner`** [link](https://testnet.bscscan.com/address/0x9c3334f3556ff36ed267de3735926db3108f9d2b)
 
-**BSC testnet TimedDealProvider address:**
+**BSC testnetTimedDealProvider  address:**
 ```solidity
 0x2690A247BA4DA35A77e05183A7E99677cfA1Adf8
 ```
@@ -37,7 +37,7 @@ In the tests, the gas price was set to **5 gwei**, and the **BNB** price was set
 
 `DealProvider` [10692](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10692)
 , `LockDealProvider` [10693](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10693)
-, `TimedDealProvider` [10694](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10694)
+, `TimedDealProvider Old` [10694](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10694)
 
 # Split
 
@@ -65,3 +65,19 @@ In the tests, the gas price was set to **5 gwei**, and the **BNB** price was set
 |----------|:-------------:|------:|------:|---:|
 | **Original Withdraw** |  `219,432` |-|0.66$|[link](https://testnet.bscscan.com/tx/0xbd6d75f5591f7ce9d0dec045707c4d46eb1d2a7323e9c4b98ec751c775945b2d) |
 | **Immutable Withdraw** |  `510,122` |+132.5%|1.53$|[link](https://testnet.bscscan.com/tx/0xdbc2e438583ea94f5b5921bcdae28362b3d933a35b2e69c27556f7019e21d87c) | 
+
+# Withdraw tests after gas optimization
+### NFT poolIds
+
+`Original` [10707](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10707)
+, `Old Immutable` [10708](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10708)
+, `Immutable` [10706](https://testnet.bscscan.com/token/0xe42876a77108e8b3b2af53907f5e533cba2ce7be?a=10706)
+
+
+### Timed Deal Provider
+| Description   |     gas usage |% Difference| ~USD Price | Transaction |
+|----------|:-------------:|------:|------:|---:|
+| **Original Withdraw** |  `219,432` |-|0.66$|[link](https://testnet.bscscan.com/tx/0x99ed027dc2d6d4496adecc6ea29e822be77115f24d42ab5d65803067a3fc2759) |
+| **Old Immutable Withdraw** |  `510,122` |+132.5%|1.53$|[link](https://testnet.bscscan.com/tx/0x293d97560dc7be78e72fecb2c77b11a4065044412402d631ec8e65bf23244667) | 
+| **Immutable Withdraw** |  `484,343` |+120.7%|1.45$|[link](https://testnet.bscscan.com/tx/0x03fc2519fd5cdc24efffa56a733b1a02e7cf1db9412887eae0a5cff036557932) | 
+
