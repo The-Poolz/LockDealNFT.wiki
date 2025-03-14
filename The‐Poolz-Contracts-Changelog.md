@@ -1,3 +1,25 @@
+# Mar 13, 2025
+> **Added immutable support for `SimpleProviders`: `DealProvider`, `LockDealProvider`, and `TimedDealProvider`**
+
+After each withdrawal or split, if any tokens remain, the user will receive a new `NFT`. Every change in amount requires a new immutable `NFT`.
+
+* **Version:** `1.4`
+
+* **Commit:** [`c5aa1e5`](https://github.com/The-Poolz/LockDealNFT/commit/c5aa1e537c50d0ef45b4645f99295730dfd81ed9)
+
+* **Release:** [`link`](https://github.com/The-Poolz/LockDealNFT/releases/tag/v1.0.6)
+
+# Feb 17, 2025
+> **Removed past-time `startTime` parameter restriction from `LockDealProvider` and `TimedDealProvider`**
+
+This change allows `DispenserProvider` to use `dispenseLock` with a past timestamp, eliminating the need to recreate assets
+
+* **Version:** `1.4`
+
+* **Commit:** [`153315a`](https://github.com/The-Poolz/LockDealNFT/commit/153315af690619848a1ce321f67ae2b3cd6bcc82)
+
+* **Release:** [`link`](https://github.com/The-Poolz/LockDealNFT/releases/tag/v1.0.5)
+
 # Jun 25, 2024 
 
 > **Updated **@openzeppelin/contracts** to version `^5.0.2`.**
